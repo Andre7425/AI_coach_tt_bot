@@ -1,0 +1,7 @@
+.env
+models/
+data/
+__pycache__/
+.cache/
+venv/
+*.log

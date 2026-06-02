@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+joblib
+pandas
+numpy
+pymongo
+python-dotenv
+google-genai
+pinecone
+sentence-transformers
+huggingface_hub
